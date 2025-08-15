@@ -1,0 +1,252 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Baloo 2', cursive;
+    background: linear-gradient(135deg, #ef65f6 0%, #fd85e9 100%);
+    color: #4a2a48;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+/* Festive Border Decoration */
+body::before, 
+body::after {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-repeat: repeat;
+    background-size: 200px;
+    opacity: 0.1;
+    pointer-events: none;
+    z-index: 50;
+}
+
+/* Top Mandala Pattern */
+body::before {
+    background-image: url('images/m.png');
+}
+
+/* Bottom Mandala Pattern */
+body::after {
+    background-image: url('images/m.png');
+    transform: rotate(180deg);
+}
+
+header {
+    background: linear-gradient(135deg, #8f2a94 0%, #840d70 100%);
+    padding: 20px;
+    text-align: center;
+    border-bottom: 5px solid #ff61d7;
+}
+
+/* Header Text Styling */
+header h1 {
+    font-family: 'Baloo 2', cursive;
+    font-size: 2.5rem;
+    color: #fff;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    animation: fadeIn 2s ease-in-out;
+}
+
+/* Header Text Animation */
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero {
+    padding: 20px;
+}
+
+/* Aura Container */
+.aura-container {
+    position: relative;
+    display: inline-block;
+}
+
+.aura {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 350px;
+    height: 350px;
+    background: radial-gradient(circle, rgba(255, 0, 195, 0.8) 0%, rgba(255, 0, 200, 0) 70%);
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    animation: auraPulse 3s infinite ease-in-out;
+    z-index: 0;
+}
+
+@keyframes auraPulse {
+    0%, 100% {
+        transform: translate(-50%, -50%) scale(1);
+        opacity: 0.8;
+    }
+    50% {
+        transform: translate(-50%, -50%) scale(1.1);
+        opacity: 1;
+    }
+}
+
+.hero img {
+    max-width: 300px;
+    width: 80%;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(154, 24, 135, 0.3);
+    position: relative;
+    z-index: 1;
+}
+
+.hero p {
+    margin-top: 15px;
+    font-size: 1.2rem;
+}
+
+.message {
+    background: rgba(255, 255, 255, 0.7);
+    margin: 20px auto;
+    padding: 20px;
+    max-width: 600px;
+    
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(231, 109, 208, 0.2);
+}
+
+
+
+/* Flower Falling Effect */
+.flowers {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 999;
+}
+
+.flower {
+    position: absolute;
+    top: -50px;
+    width: 30px;
+    height: 30px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    animation: fall linear forwards;
+}
+
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* New Font for Headers */
+h1, h2 {
+    font-family: 'Baloo 2', cursive;
+    color: #170318;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* Background Gradient */
+body {
+    background: linear-gradient(135deg, #8f2a94 0%, #840d70 100%);
+}
+
+/* Image Animation */
+.aura-container img {
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+/* Section Layout */
+section {
+    padding: 20px;
+    margin: 20px 0;
+    background: rgba(255, 255, 255, 0.8);
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Footer Styling */
+footer {
+    background: #f953e8;
+    color: #fff;
+    padding: 10px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+    header {
+        font-size: 1.2rem;
+    }
+    .hero p {
+        font-size: 1rem;
+    }
+}
+
+/* Responsive Header */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 1.5rem;
+    }
+}
+
+/* Spiritual Icons Styling */
+.spiritual-icons {
+    margin-top: 10px;
+}
+
+.spiritual-icons a {
+    color: #ff6f61;
+    margin: 0 10px;
+    font-size: 1.5rem;
+    transition: color 0.3s ease;
+}
+
+.spiritual-icons a:hover {
+    color: #f0f0f0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .spiritual-icons a {
+        font-size: 1.3rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .spiritual-icons a {
+        font-size: 1.1rem;
+    }
+}
